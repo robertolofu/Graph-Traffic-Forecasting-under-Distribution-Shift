@@ -1,0 +1,28 @@
+{
+  "name": "gru_plateau_adam",
+  "n_params": 3747,
+  "epochs_run": 60,
+  "best_epoch": 58,
+  "train_mae": 3.524393353285391,
+  "val_mae": 3.3427013165182444,
+  "duration": 679.2764537334442,
+  "seconds_per_epoch": 11.32,
+  "early_stopping": false,
+  "device": "mps",
+  "checkpoint": "checkpoints/gru_plateau_adam.pth",
+  "args": {
+    "name": "gru_plateau_adam",
+    "dataroot": "data/raw/metr-la.h5",
+    "device": "auto",
+    "seed": 42,
+    "n_epochs": 60,
+    "patience": 10,
+    "batch_size": 64,
+    "hidden_dim": 32,
+    "lr": 0.001,
+    "optimizer": "adam",
+    "lr_factor": 0.1,
+    "lr_patience": 5,
+    "clip": 5.0
+  }
+}

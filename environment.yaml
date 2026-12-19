@@ -1,0 +1,17 @@
+# Ambiente conda usato in locale (macOS, Apple Silicon).
+#   conda env create -f environment.yaml
+#   conda activate dl-traffic
+# Tutto da conda-forge: mescolare torch da pip con le librerie di conda-forge può dare conflitti.
+# Su Colab basta requirements.txt.
+
+name: dl-traffic
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytorch>=2.2
+  - numpy>=1.26
+  - pandas>=2.2
+  - h5py
+  - pyyaml>=6.0
+  - scikit-learn>=1.4

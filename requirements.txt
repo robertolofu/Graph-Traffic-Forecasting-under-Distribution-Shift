@@ -1,0 +1,6 @@
+torch>=2.2
+numpy>=1.26
+pandas>=2.2
+h5py>=3.10
+PyYAML>=6.0
+scikit-learn>=1.4

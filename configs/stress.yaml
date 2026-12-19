@@ -1,0 +1,23 @@
+# Definizione dello stress test.
+# Scritta prima di valutare qualsiasi modello sul test.
+# Sottoinsieme ad alta congestione.
+# Una finestra è congestionata se la velocità media di rete, all'ultimo passo
+# della storia, è sotto la soglia. Le finestre in cui all'ultimo passo non
+# c'è nessuna lettura valida restano fuori (la media non esiste).
+# Limite: cambia la popolazione valutata, quindi l'errore cresce anche perché
+# la congestione è di per sé più difficile da prevedere.
+congestion:
+  enabled: true
+  metric: network_mean_speed_last_step
+
+  # 10° percentile della velocità media di rete, calcolato solo sul train.
+  # p5 dava troppe poche finestre, p20 era troppo vicino al traffico normale.
+  threshold_mph: 50.24
+  threshold_source: "percentile 10 della velocità media di rete sul solo train"
+
+  # Stima fatta prima di aver eseguito lo stress test (11,7% del test). Il conteggio reale è 802 finestre.
+  expected_windows: 716
+
+# Stesse metriche del regime normale, così le tabelle si affiancano.
+metrics: [mae, rmse, pinball, coverage, mean_interval_width]
+horizons: [3, 6, 12]

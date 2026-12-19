@@ -1,0 +1,35 @@
+{
+  "directed": {
+    "n_edges": 1515,
+    "sparsity": 0.96447164767131,
+    "mean_out_degree": 7.318840579710145,
+    "no_out_edges": 5,
+    "no_in_edges": 2,
+    "isolated": 1,
+    "symmetric": false,
+    "row_sum_min": 0.0,
+    "row_sum_max": 1.0000001192092896
+  },
+  "symmetric": {
+    "n_edges": 2626,
+    "sparsity": 0.9384175226302707,
+    "mean_out_degree": 12.68599033816425,
+    "no_out_edges": 1,
+    "no_in_edges": 1,
+    "isolated": 1,
+    "symmetric": true,
+    "row_sum_min": 0.0,
+    "row_sum_max": 1.2550380229949951
+  },
+  "identity": {
+    "n_edges": 0,
+    "sparsity": 1.0,
+    "mean_out_degree": 0.0,
+    "no_out_edges": 207,
+    "no_in_edges": 207,
+    "isolated": 207,
+    "symmetric": true,
+    "row_sum_min": 0.0,
+    "row_sum_max": 0.0
+  }
+}
